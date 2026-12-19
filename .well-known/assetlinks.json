@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.benedikt1903.globuspocus",
+    "sha256_cert_fingerprints": [
+      "56:7E:50:3E:20:72:4B:E4:8B:17:B4:44:26:31:DA:8D:94:37:5F:4F:A6:27:A5:46:ED:E2:7A:16:4D:1B:A0:C2"
+    ]
+  }
+}]
